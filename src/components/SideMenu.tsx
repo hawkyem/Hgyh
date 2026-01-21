@@ -41,7 +41,7 @@ const SideMenu = ({ isOpen, onClose, onAdminClick }: SideMenuProps) => {
       />
 
       <div
-        className={`fixed left-0 top-0 bottom-0 w-80 bg-gradient-to-b from-green-700 via-green-600 to-emerald-600 z-50 shadow-2xl transition-transform duration-500 ease-out ${
+        className={`fixed left-0 top-0 bottom-0 w-80 bg-gradient-to-b from-green-600 via-green-500 to-orange-500 z-50 shadow-2xl transition-transform duration-500 ease-out ${
           isVisible ? 'translate-x-0' : '-translate-x-full'
         }`}
         style={{

@@ -14,7 +14,7 @@ const BottomNav = ({ currentSection, setCurrentSection }: BottomNavProps) => {
   ];
 
   return (
-    <nav className="bg-gradient-to-r from-green-700 via-green-600 to-emerald-600 border-t-4 border-yellow-400 shadow-2xl sticky bottom-0 z-30">
+    <nav className="bg-gradient-to-r from-green-600 via-green-500 to-orange-500 border-t-4 border-orange-300 shadow-2xl sticky bottom-0 z-30">
       <div className="grid grid-cols-4 gap-1 p-2">
         {navItems.map((item) => {
           const Icon = item.icon;
@@ -26,8 +26,8 @@ const BottomNav = ({ currentSection, setCurrentSection }: BottomNavProps) => {
               onClick={() => setCurrentSection(item.id)}
               className={`flex flex-col items-center justify-center p-2 rounded-xl transition-all duration-300 ${
                 isActive
-                  ? 'bg-yellow-400 text-green-900 shadow-lg scale-105'
-                  : 'text-white hover:bg-green-500'
+                  ? 'bg-gradient-to-r from-orange-400 to-yellow-300 text-green-900 shadow-lg scale-110'
+                  : 'text-white hover:bg-white/20'
               }`}
             >
               <Icon className={`w-6 h-6 mb-1 transition-transform ${isActive ? 'animate-bounce' : ''}`} />
